@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{font-family:Arial,Helvetica,sans-serif;margin:0;background:linear-gradient(180deg,#081228,#042033);color:#e6f0ff}
+header{padding:18px;text-align:center;background:linear-gradient(90deg,#083b6b,#0b6b83);box-shadow:0 4px 14px rgba(0,0,0,.4)}
+h1{margin:0;font-size:20px} .subtitle{font-size:12px;color:#bfeaff;margin-top:6px}
+main{padding:14px;max-width:980px;margin:0 auto}
+.controls{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+.btn{background:#1fb6ff;border:none;padding:10px 14px;border-radius:8px;color:#00263b;font-weight:700;cursor:pointer}
+.btn.alt{background:#f0ad4e;color:#1b2b2f}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.panels{display:flex;gap:12px;flex-wrap:wrap}
+.panel{flex:1;min-width:260px;background:linear-gradient(180deg,#062b36,#022428);padding:12px;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.small{font-size:13px;color:#a9dbe8;margin-bottom:8px}
+#leagueTable table,#leadersTable table{width:100%;border-collapse:collapse;color:#e6f0ff}
+#leagueTable th,#leagueTable td,#leadersTable th,#leadersTable td{padding:8px;border-bottom:1px dashed rgba(255,255,255,.03);text-align:left}
+.rank1{background:linear-gradient(90deg,#ffd70022,#ffd70011)}
+.logpanel{margin-top:12px}
+#log{height:160px;overflow:auto;background:#021017;padding:8px;border-radius:6px;border:1px solid rgba(255,255,255,.03)}
+footer{text-align:center;padding:12px;color:#9fcbdc;font-size:13px;margin-top:12px}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>DLFC — Durak League & Cup</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><h1>DLFC — Durak League & Cup</h1><div class="subtitle">Саят & боты • Лига (12 игр) → Кубок (top‑4)</div></header>
+<main>
+  <section class="controls">
+    <button id="startLeague" class="btn">▶ Начать Лигу (12 игр)</button>
+    <button id="startCup" class="btn" disabled>🥇 Запустить Кубок (top‑4)</button>
+    <button id="resetAll" class="btn alt">🔄 Сбросить историю</button>
+  </section>
+
+  <section class="panels">
+    <div class="panel">
+      <h2>Текущая лига</h2>
+      <div id="leagueInfo" class="small">Игры: <span id="gamesPlayed">0</span>/12</div>
+      <div id="leagueTable"></div>
+    </div>
+
+    <div class="panel">
+      <h2>Таблица лидеров (история)</h2>
+      <div id="leadersTable"></div>
+    </div>
+  </section>
+
+  <section class="logpanel panel">
+    <h3>Журнал</h3>
+    <div id="log"></div>
+  </section>
+</main>
+<footer>Готово — версия финала. Загружай на GitHub Pages.</footer>
+<script src="js/game.js"></script>
+</body>
+</html>
